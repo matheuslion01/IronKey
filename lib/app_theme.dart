@@ -54,3 +54,4 @@ static ThemeData darkTheme = ThemeData(
  scaffoldBackgroundColor: backgroundDark,
  );
 }
+
